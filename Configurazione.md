@@ -1,10 +1,8 @@
-## Configurazione iniziale
-
 Per personalizzare l'applicazione bisogna modificare il file "Config.pay" contenuto nella cartella "assets".
 
-### Configurare il dominio
+## Configurare il dominio
 
-Il primo passo da fare è definire il dominio di lavoro. Il dominio è l'ente definito in GovPay ed il "value" è il codice fiscale dell'ente.
+Il primo passo da fare è definire il dominio di lavoro.
 
 ```javascript
 ...
@@ -22,6 +20,9 @@ Il primo passo da fare è definire il dominio di lavoro. Il dominio è l'ente de
 ...
 ```
 
+Il campo “value” è il codice fiscale dell’ente configurato in GovPay.
+Il file immagine del “logo” deve essere posizionato nella cartella “assets/images/domini”.
+
 ### Configurare l'url del servizio
 
 Definire l'indirizzo di accesso pubblico "PUBLIC_ROOT_SERVICE" al servizio GovPay.
@@ -36,7 +37,7 @@ Definire l'indirizzo di accesso pubblico "PUBLIC_ROOT_SERVICE" al servizio GovPa
 
 È possibile gestire con una singola installazione più enti in due modalità.
 
-### Modalità multi ente
+### Modalità multiente
 
 In questo caso il portale è unico e l'utente ha la possibilità di scegliere l'ente con cui operare.
 
@@ -69,8 +70,7 @@ Se l'elenco dei domini contiene più di un ente l'applicazione visualizzerà una
 
 ### Modalità sottodominio
 
-Se il portale viene servito con un dominio di terzo livello come "sottodominio.dominio.it", il file di configurazione che viene cercato è "Config@sottodominio.pay".
-
+È possibile utilizzare una stessa installazione per più domini di terzo livello. In questo caso è necessario creare una configurazione chiamata “Config@name.pay” dove “name" è il nome del dominio di terzo livello (name.dominio.it). Va create anche la cartella delle traduzioni per il sottodominio: “i18n@name”.
 
 ### Multilingua
 
@@ -112,7 +112,10 @@ Se l'elenco dei domini contiene più di un ente l'applicazione visualizzerà una
 
 ### Configurazioni lingue
 
-L'applicazione è configurabile multilingua e nel caso siano presenti più lingue, verrà mostrato il menu di scelta.
+L'applicazione è configurabile multilingua e nel caso siano presenti più lingue (come nell’esempio), sarà mostrato, nella barra in alto, un menu di scelta.
+
+Al momento sono disponibili di default le lingue “it” e “en”, ma è possibile aggiungere altre lingue, definendole nella lista delle traduzioni e creando nella cartella “i18n” il file relativo (“it.json”, “en.json”).
+
 
 ```javascript
 ...
