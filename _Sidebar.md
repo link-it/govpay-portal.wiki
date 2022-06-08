@@ -6,3 +6,6 @@
     * [Configurazione singolo ente](https://github.com/link-it/govpay-portal/wiki/Configurazione-singolo-ente)
     * [Configurazione multi ente](https://github.com/link-it/govpay-portal/wiki/Configurazione-multi-ente)
     * [Internazionalizzazione (i18n)](https://github.com/link-it/govpay-portal/wiki/Internazionalizzazione-(i18n))
+    * [Configurare-SPID](https://github.com/link-it/govpay-portal/wiki/Configurare-SPID)
+    * [Configurare IAM](https://github.com/link-it/govpay-portal/wiki/Configurare-IAM)
+    * [Configurare reCAPTCHA](https://github.com/link-it/govpay-portal/wiki/Configurare-reCAPTCHA)
