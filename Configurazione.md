@@ -1,10 +1,10 @@
 ## Configurazione iniziale
 
-Per personalizzaze l'applicazione bisogna modifcare il file "Config.pay" contenuto nella cartella "assets".
+Per personalizzare l'applicazione bisogna modificare il file "Config.pay" contenuto nella cartella "assets".
 
 ### 1 - Configurare il dominio
 
-Il primo passo da fare è definire il dominio di lavoro. Il dominio è l'ente definito in GovPay ed il "value" è il codice fiscel dell'ente.
+Il primo passo da fare è definire il dominio di lavoro. Il dominio è l'ente definito in GovPay ed il "value" è il codice fiscale dell'ente.
 
 ```javascript
 ...
@@ -69,10 +69,10 @@ Se l'elenco dei domini contiene più di un ente l'applicazione visualizzerà una
 
 ### Modalità sottodominio
 
-È possibile Sottodominio dell'ente "sottodominio.dominio.it" ed in questo caso il file di configurazione che viene cercato è "Config@sottodominio.pay".
+Se il portale viene servito con un dominio di terzo livello come "sottodominio.dominio.it", il file di configurazione che viene cercato è "Config@sottodominio.pay".
 
 
-### Multiligua
+### Multilingua
 
 L'applicazione è configurabile anche gestire più lingue.
 
