@@ -36,9 +36,9 @@ Definire l'indirizzo di accesso pubblico "PUBLIC_ROOT_SERVICE" al servizio GovPa
 
 È possibile gestire con una singola installazione più enti in due modalità.
 
-### Modalità multitenant
+### Modalità multi ente
 
-In questo caso il portale è unico e l'utente ha l apossibilità di scegliere l'ente con cui operare.
+In questo caso il portale è unico e l'utente ha la possibilità di scegliere l'ente con cui operare.
 
 In questo caso è necessario configurare più di un dominio come segue:
 
