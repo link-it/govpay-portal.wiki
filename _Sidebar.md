@@ -8,4 +8,5 @@
     * [Internazionalizzazione (i18n)](https://github.com/link-it/govpay-portal/wiki/Internazionalizzazione-(i18n))
     * [Configurare-SPID](https://github.com/link-it/govpay-portal/wiki/Configurare-SPID)
     * [Configurare IAM](https://github.com/link-it/govpay-portal/wiki/Configurare-IAM)
+    * [Configurazione informazioni del gestore](https://github.com/link-it/govpay-portal/wiki/Configurazione-informazioni-del-gestore)
     * [Configurare reCAPTCHA](https://github.com/link-it/govpay-portal/wiki/Configurare-reCAPTCHA)
