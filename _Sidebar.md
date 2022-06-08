@@ -5,4 +5,4 @@
   * [Configurazione](https://github.com/link-it/govpay-portal/wiki/Configurazione)
     * [Configurazione singolo ente](https://github.com/link-it/govpay-portal/wiki/Configurazione-singolo-ente)
     * [Configurazione multi ente](https://github.com/link-it/govpay-portal/wiki/Configurazione-multi-ente)
-    * [Internazionalizzazione](https://github.com/link-it/govpay-portal/wiki/Internazionalizzazione)
+    * [Internazionalizzazione (i18n)](https://github.com/link-it/govpay-portal/wiki/Internazionalizzazione-(i18n))
