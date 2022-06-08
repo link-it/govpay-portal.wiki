@@ -82,16 +82,6 @@ Tutto questo viene fatto tramite modificando il file "Config.pay" contenuto nell
 
 ```javascript
 ...
-  global.PayConfig = {
-    ...
-    DOMINI: _elencoDomini(),
-    ...
-  };
-...
-```
-
-```javascript
-...
   function _elencoDomini() {
     return [
       {
@@ -122,17 +112,7 @@ Se l'elenco dei domini contiene più di un ente l'applicazione visualizzerà una
 
 ### Configurazioni lingue
 
-L'applicazione è configurabile multingua e nel caso siano presenti più lingue, sarà mostrato il menu di scelta della lingua.
-
-```javascript
-...
-  global.PayConfig = {
-    ...
-    LINGUE: _traduzioni(),
-    ...
-  };
-...
-```
+L'applicazione è configurabile multilingua e nel caso siano presenti più lingue, verrà mostrato il menu di scelta.
 
 ```javascript
 ...
