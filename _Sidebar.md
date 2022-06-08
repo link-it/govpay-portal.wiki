@@ -3,4 +3,5 @@
   * [Home](https://github.com/link-it/govpay-portal/wiki/Home)
   * [Installazione](https://github.com/link-it/govpay-portal/wiki/Installazione)
   * [Configurazione](https://github.com/link-it/govpay-portal/wiki/Configurazione)
-    * [Configurare singolo ente](https://github.com/link-it/govpay-portal/wiki/Configurare-singolo-ente)
+    * [Configurazione singolo ente](https://github.com/link-it/govpay-portal/wiki/Configurazione-singolo-ente)
+    * [Configurazione multi ente](https://github.com/link-it/govpay-portal/wiki/Configurazione-multi-ente)
