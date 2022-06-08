@@ -1,8 +1,8 @@
-È possibile gestire con una singola installazione più enti in due modalità.
+È possibile gestire con una singola installazione più enti in due modalità: Multiente e Sottodominio.
 
-In questo caso il portale è unico e l'utente ha la possibilità di scegliere l'ente con cui operare.
+## Multiente
 
-In questo caso è necessario configurare più di un dominio come segue:
+Configurare la lista dei dominio da gestire come segue
 
 ```javascript
 ...
@@ -27,7 +27,8 @@ In questo caso è necessario configurare più di un dominio come segue:
 ...
 ```
 
-Se l'elenco dei domini contiene più di un ente l'applicazione visualizzerà una pagina di scelta dell'ente/dominio da cui iniziare, ma sarà sempre possibile cambiare ente/dominio con il menu a scelta il alto a sinistra.
+All’avvio verrà mostrata all'utente una pagina di scelta dell'ente su cui operare.
+
 
 ### Modalità sottodominio
 
