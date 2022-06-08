@@ -1,5 +1,3 @@
-# Configurare il dominio
-
 Il primo passo da fare è definire il dominio di lavoro.
 
 ```javascript
