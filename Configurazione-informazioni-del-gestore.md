@@ -56,3 +56,5 @@
   }
 ...
 ```
+
+Il percorso delle immagini (Logo, Background) è relativo alla cartella “assets/images”. 
