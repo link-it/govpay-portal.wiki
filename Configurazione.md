@@ -2,7 +2,7 @@
 
 Per personalizzare l'applicazione bisogna modificare il file "Config.pay" contenuto nella cartella "assets".
 
-### 1 - Configurare il dominio
+### Configurare il dominio
 
 Il primo passo da fare è definire il dominio di lavoro. Il dominio è l'ente definito in GovPay ed il "value" è il codice fiscale dell'ente.
 
@@ -22,7 +22,7 @@ Il primo passo da fare è definire il dominio di lavoro. Il dominio è l'ente de
 ...
 ```
 
-### 2 - Configurare l'url del servizio
+### Configurare l'url del servizio
 
 Definire l'indirizzo di accesso pubblico "PUBLIC_ROOT_SERVICE" al servizio GovPay.
 
