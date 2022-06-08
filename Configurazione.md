@@ -2,26 +2,11 @@ Per personalizzare l'applicazione bisogna modificare il file "Config.pay" conten
 
 ## Configurare il dominio
 
-Il primo passo da fare è definire il dominio di lavoro.
+Il primo passo da fare è definire il dominio o i domini su cui operare.
 
-```javascript
-...
-  function _elencoDomini() {
-    return [
-      {
-        label: 'Comune Dimostrativo',
-        value: '01234567890', // Codice fiscale ente
-        logo: 'logo-comune-dimostrativo.png',
-        altText: 'Comune Dimostrativo',
-        href: 'https://www.comune-dimostrativo.it/'
-      }
-    ];
-  }
-...
-```
-
-Il campo “value” è il codice fiscale dell’ente configurato in GovPay.
-Il file immagine del “logo” deve essere posizionato nella cartella “assets/images/domini”.
+Il portale è configurabile come:
+    * [Singolo ente](https://github.com/link-it/govpay-portal/wiki/Configurazione-singolo-ente)
+    * [Multi ente](https://github.com/link-it/govpay-portal/wiki/Configurazione-multi-ente)
 
 ### Configurare l'url del servizio
 
