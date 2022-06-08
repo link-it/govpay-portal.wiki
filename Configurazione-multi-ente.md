@@ -30,7 +30,7 @@ Configurare la lista dei dominio da gestire come segue
 All’avvio verrà mostrata all'utente una pagina di scelta dell'ente su cui operare.
 
 
-### Modalità sottodominio
+## Modalità sottodominio
 
 È possibile utilizzare una stessa installazione per più domini di terzo livello. In questo caso è necessario creare una configurazione denominata “Config@name.pay” dove “name" è il nome del dominio di terzo livello (name.dominio.it). In questo caso va create anche la cartella delle traduzioni per il nuovo sottodominio come segue: “i18n@name”.
 
